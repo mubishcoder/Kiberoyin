@@ -1,0 +1,6 @@
+{
+  "name": "Serverdan Qochish — Escape Room",
+  "description": "O'zbek tilidagi terminal uslubidagi 5 bosqichli mantiqiy qochish o'yini — jumboqlar, shifrlar va AI yordamchisi bilan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
